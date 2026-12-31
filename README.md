@@ -503,9 +503,7 @@ Possible future extensions include:
 
 ## 📄 License
 
-This project is currently provided for educational and portfolio purposes.
-
-A formal open-source license can be added later if required.
+This project is licensed under the [MIT License](LICENSE).
 
 ---
 
